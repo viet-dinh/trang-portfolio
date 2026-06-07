@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Real Estate ERP — Case Study</title>
+<link rel="stylesheet" href="styles.css">
+<style>
+  .cs-img{ border-radius:24px; background-size:cover; background-position:center; }
+  .dv-label{ font-size:16px; line-height:24px; color:var(--text-3); }
+  .dv-value{ margin-top:8px; font-weight:500; font-size:18px; line-height:28px; color:var(--violet); }
+  .cs-h2{ font-weight:700; font-size:48px; line-height:60px; color:var(--ink); }
+  .cs-body{ font-size:20px; line-height:30px; color:var(--ink); white-space:pre-line; }
+  /* challenge row */
+  .chal{ position:relative; width:1062px; display:flex; gap:40px; }
+  .chal .lead{ width:300px; font-size:20px; line-height:30px; color:rgba(44,62,80,.8); }
+  .chal .divider{ width:1px; align-self:stretch; background:rgb(229,231,235); }
+  .chal .body{ width:681px; font-size:20px; line-height:30px; color:var(--ink); }
+  /* process */
+  .step{ display:flex; flex-direction:row; gap:20px; align-items:center; width:1120px; }
+  .step .circle{ width:158px; height:158px; flex:none; border-radius:999px; background:rgb(224,231,255);
+    box-shadow:0 2px 10px rgba(0,0,0,.1); display:flex; align-items:center; justify-content:center; }
+  .step .circle svg{ width:78px; height:78px; opacity:.7; color:rgb(79,57,246); }
+  .step h4{ font-weight:700; font-size:24px; line-height:32px; color:#000; }
+  .step p{ margin-top:12px; font-size:20px; line-height:30px; color:#000; white-space:pre-line; }
+  .chev{ display:flex; flex-direction:column; align-items:center; color:rgb(163,179,255); }
+  .chev svg{ width:34px; height:34px; }
+  /* related project glass card (reuse home pattern) */
+  .rel-img{ width:725px; height:414px; border-radius:8px; overflow:hidden;
+    box-shadow:0 25px 50px -12px rgba(0,0,0,.25); background-size:cover; background-position:center; }
+</style>
+</head>
+<body>
+<div id="scaler">
+  <div class="page" data-screen-label="Real Estate ERP" style="height:8935px;">
+
+    <!-- ===== HERO (0 / 819) ===== -->
+    <section class="abs" style="left:0;top:0;width:1440px;height:819px;overflow:hidden;">
+      <div class="abs" style="left:0;top:0;width:1440px;height:819px;background:linear-gradient(0deg, #F9F9FF 0%, rgba(249,249,255,0.40) 50%, rgba(249,249,255,0) 100%), url(./assets/proj-erp.png) #d3d3d3 50% / cover no-repeat;"></div>
+      <div class="abs col" style="left:200px;top:632px;width:1040px;gap:16px;">
+        <h1 style="font-family:'Baskervville',serif;font-weight:700;font-size:56px;line-height:1.2;text-transform:uppercase;color:#2C3E50;">Real Estate ERP SYSTEM</h1>
+        <span style="font-weight:600;font-size:32px;line-height:40px;letter-spacing:-.02em;color:var(--text-2);">Product Designer</span>
+      </div>
+    </section>
+
+    <!-- ===== INFO BAR (819 / 140) ===== -->
+    <section class="abs" style="left:0;top:819px;width:1440px;height:140px;">
+      <div class="abs row" style="left:189px;top:80px;width:1062px;gap:24px;justify-content:center;align-items:flex-start;">
+        <div class="col" style="width:240.333px;"><span class="dv-label">TIMELINE</span><span class="dv-value">12 Months</span></div>
+        <div class="col" style="width:240.333px;"><span class="dv-label">ROLE</span><span class="dv-value">UX/UI Designer</span></div>
+        <div class="col" style="width:240.333px;"><span class="dv-label">TEAM</span><span class="dv-value">2 Designers</span></div>
+        <div class="col" style="width:240.333px;"><span class="dv-label">DOMAIN</span><span class="dv-value">Enterprise Resource Planning</span></div>
+      </div>
+    </section>
+
+    <!-- ===== OVERVIEW + CHALLENGES (959 / 1294) ===== -->
+    <section class="abs" style="left:0;top:959px;width:1440px;height:1294px;">
+      <!-- Overview -->
+      <div class="abs col" style="left:189px;top:80px;width:1062px;gap:40px;">
+        <h2 class="cs-h2">Overview</h2>
+        <p class="cs-body">This project was a large-scale real estate management platform designed to support HRM, CRM, CMS, and Sales Cart workflows across enterprise operational systems. The platform served multiple internal roles including administrators, managers, sales teams, and employees, while handling complex operational processes and large-scale business data.
+As a Product Designer, I led the product design for HRM workflows and collaborated closely on CRM, CMS, and Sales Cart systems. My responsibilities included simplifying operational experiences, designing scalable information architecture, and building consistent UI systems across the ecosystem.
+Unlike customer-facing products, the primary focus of this ERP platform was improving operational efficiency and helping users manage daily workflows faster and more accurately within a highly complex enterprise environment.</p>
+      </div>
+      <!-- Challenges -->
+      <div class="abs col" style="left:189px;top:584px;width:1062px;gap:40px;">
+        <h2 class="cs-h2">Challenges</h2>
+        <div class="col" style="gap:0;">
+          <div class="chal" style="padding-bottom:40px;">
+            <div class="lead">Managing Complex Multi-role Workflows</div>
+            <div class="divider"></div>
+            <div class="body">One of the biggest challenges was managing complex workflows across multiple modules and user roles. Each department had different operational requirements, approval flows, and data structures, making the system increasingly difficult to navigate and maintain consistency.</div>
+          </div>
+          <div class="chal" style="padding-bottom:40px;">
+            <div class="lead">Designing Data-Heavy Interfaces</div>
+            <div class="divider"></div>
+            <div class="body">Another challenge was designing data-heavy interfaces without overwhelming users. Many screens included advanced tables, reports, filters, dashboards, and management flows that needed to remain clear, efficient, and easy to scan during long-term usage.</div>
+          </div>
+          <div class="chal">
+            <div class="lead">Evolving Project Requirements</div>
+            <div class="divider"></div>
+            <div class="body">The project also evolved continuously throughout development, requiring close collaboration with developers, stakeholders, and cross-functional teams to balance business goals, technical constraints, and usability.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== WIDE IMAGE (2253 / 800) ===== -->
+    <section class="abs" style="left:0;top:2253px;width:1440px;height:800px;">
+      <div class="abs cs-img" style="left:80px;top:0;width:1280px;height:800px;background-image:url(./assets/erp-wide.png);"></div>
+    </section>
+
+    <!-- ===== SOLUTIONS & IDEATION (3053 / 2522) ===== -->
+    <section class="abs" style="left:0;top:3053px;width:1440px;height:2522px;">
+      <h2 class="abs cs-h2 sticky" data-sticky-title data-natural-top="80" style="left:80px;top:80px;width:320px;line-height:60px;">Solutions &amp; Ideation</h2>
+      <div class="abs col" style="left:570px;top:80px;width:790px;gap:80px;">
+        <div class="col" style="gap:32px;">
+          <div class="cs-img" style="width:790px;height:592px;background-image:url(./assets/erp-sol-1.png);"></div>
+          <p class="cs-body" style="white-space:normal;">To improve usability, I focused on restructuring information hierarchy and simplifying operational workflows across the system. Complex processes were redesigned into clearer task-based experiences to reduce friction and improve workflow efficiency for different user roles.</p>
+        </div>
+        <div class="col" style="gap:56px;">
+          <div class="cs-img" style="width:790px;height:560px;background-image:url(./assets/erp-sol-2.png);"></div>
+          <p class="cs-body" style="white-space:normal;">For data-heavy modules, I optimized table layouts, filtering systems, dashboards, and navigation structures to improve readability and reduce cognitive load. Reusable components and standardized interaction patterns were also implemented to maintain consistency and scalability across the growing enterprise ecosystem.</p>
+        </div>
+        <div class="col" style="gap:32px;">
+          <div class="cs-img" style="width:790px;height:570px;background-image:url(./assets/erp-sol-3.png);"></div>
+          <p class="cs-body" style="white-space:normal;">The platform was built with scalability in mind, allowing future modules and business requirements to be integrated more efficiently without heavily impacting the overall experience.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== DESIGN PROCESS (5575 / 656) ===== -->
+    <section class="abs" style="left:0;top:5575px;width:1440px;height:656px;">
+      <h2 class="abs" style="left:80px;top:80px;width:1280px;font-family:'Poppins',sans-serif;font-weight:600;font-size:48px;line-height:60px;color:#2C3E50;">Design Process</h2>
+      <!-- circles row -->
+      <div class="abs row" style="left:80px;top:204px;width:1280px;justify-content:center;align-items:center;gap:20px;">
+        <div class="hcircle"><svg viewBox="0 0 24 24" fill="none"><circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="2"/><path d="M16 16l5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M8 11h6M8 8h6M8 14h4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></div>
+        <span class="harrow"><svg viewBox="0 0 24 24" fill="none"><path d="M9 6l6 6-6 6" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        <div class="hcircle"><svg viewBox="0 0 24 24" fill="none"><rect x="3" y="4" width="18" height="17" rx="2" stroke="currentColor" stroke-width="2"/><path d="M3 9h18M8 2v4M16 2v4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="12" cy="14" r="2.4" stroke="currentColor" stroke-width="1.6"/><path d="M15 17l1.8 1.8" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></div>
+        <span class="harrow"><svg viewBox="0 0 24 24" fill="none"><path d="M9 6l6 6-6 6" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        <div class="hcircle"><svg viewBox="0 0 24 24" fill="none"><path d="M12 3a6 6 0 0 0-3.5 10.9c.6.4 1 1.1 1 1.8V17h5v-1.3c0-.7.4-1.4 1-1.8A6 6 0 0 0 12 3z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M9 20h6M10 22h4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></div>
+        <span class="harrow"><svg viewBox="0 0 24 24" fill="none"><path d="M9 6l6 6-6 6" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        <div class="hcircle"><svg viewBox="0 0 24 24" fill="none"><path d="M3 17.5L14 6.5l3.5 3.5L6.5 21H3v-3.5z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M14 6.5l2.5-2.5a1.7 1.7 0 0 1 2.5 0l1 1a1.7 1.7 0 0 1 0 2.5L17.5 10" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></div>
+        <span class="harrow"><svg viewBox="0 0 24 24" fill="none"><path d="M9 6l6 6-6 6" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        <div class="hcircle"><svg viewBox="0 0 24 24" fill="none"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+      </div>
+      <!-- labels row -->
+      <div class="abs row" style="left:80px;top:411px;width:1280px;justify-content:center;align-items:flex-start;">
+        <div class="hlabel"><span class="t">Emphatize</span><span class="d">Research Users,
+Analyze Workflows,
+Identify Pain Points</span></div>
+        <div class="hlabel"><span class="t">Define</span><span class="d">Define Personas,
+Structure Information,
+Prioritize Problems</span></div>
+        <div class="hlabel"><span class="t">Ideate</span><span class="d">Optimize Workflows,
+Explore Solutions,
+Standardize Patterns</span></div>
+        <div class="hlabel"><span class="t">Design</span><span class="d">Design Interfaces,
+Build Components,
+Create Prototypes</span></div>
+        <div class="hlabel"><span class="t">Test</span><span class="d">UI Testing,
+Review with Teams,
+Refine Experiences</span></div>
+      </div>
+    </section>
+
+    <!-- ===== CONCLUSION (6231 / 974) ===== -->
+    <section class="abs" style="left:0;top:6231px;width:1440px;height:974px;">
+      <h2 class="abs cs-h2 sticky" data-sticky-title data-natural-top="80" style="left:80px;top:80px;width:276px;">Conclusion</h2>
+      <div class="abs col" style="left:570px;top:80px;width:790px;gap:64px;align-items:center;">
+        <div class="cs-img" style="width:790px;height:570px;background-image:url(./assets/erp-conclusion.png);"></div>
+        <p class="cs-body" style="white-space:normal;">What I found most valuable about this project was learning how enterprise products require a much deeper understanding of operational problems beyond visual design. This project helped me strengthen my ability to balance complex business requirements, technical constraints, and real user needs while designing systems that support long-term scalability and everyday efficiency.</p>
+      </div>
+    </section>
+
+    <!-- ===== RELATED (7205 / 1462) ===== -->
+    <section class="abs" style="left:0;top:7205px;width:1440px;height:1462px;border-top:1px solid rgb(238,238,242);">
+      <h2 class="abs" style="left:120px;top:120px;width:1260px;font-family:'Baskervville',serif;font-weight:600;font-size:64px;text-align:center;line-height:120%;letter-spacing:-1.28px;color:#2C3E50;">You might also like some of our stories</h2>
+
+      <!-- Social Travel -->
+      <div class="abs" style="left:120px;top:394px;width:1260px;height:414px;">
+        <div class="abs rel-img" style="left:0;top:0;background-image:url(./assets/proj-social-travel.png);"></div>
+        <div class="abs col" style="left:749px;top:41px;width:511px;align-items:flex-end;">
+          <span style="font-weight:500;font-size:14px;line-height:20px;color:var(--blue-label);">Highlight Projects</span>
+          <span style="font-weight:500;font-size:40px;line-height:48px;letter-spacing:-.02em;color:var(--ink);">Social Travel Platform</span>
+          <div class="row" style="gap:8px;margin-top:8px;justify-content:flex-end;">
+            <span class="badge">Cross-platform</span><span class="badge">Product Scalability</span><span class="badge">E-commerce Experience</span>
+          </div>
+        </div>
+        <div class="abs glass-card col" style="left:660px;top:169px;width:600px;height:204px;padding:40px;align-items:flex-end;">
+          <p style="width:516px;font-size:16px;text-align:right;line-height:24px;color:var(--ink);">Social travel platform integrating e-commerce, restaurant booking, and multi-service travel experiences across web and mobile applications.</p>
+          <a class="btn btn-ghost compact" href="Social Travel Platform.html" style="margin-top:24px;">Explore<span class="arw"><svg viewBox="0 0 20 20" fill="none"><path d="M4 10h11M11 5l5 5-5 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
+        </div>
+      </div>
+
+      <!-- Sports -->
+      <div class="abs" style="left:120px;top:928px;width:1260px;height:414px;">
+        <div class="abs rel-img" style="left:535px;top:0;background-image:url(./assets/proj-sports.png);"></div>
+        <div class="abs col" style="left:0;top:41px;width:511px;align-items:flex-start;">
+          <span style="font-weight:500;font-size:14px;line-height:20px;color:var(--blue-label);">Highlight Projects</span>
+          <span style="font-weight:500;font-size:40px;line-height:48px;letter-spacing:-.02em;color:var(--ink);">Sports Social Platform</span>
+          <div class="row" style="gap:8px;margin-top:8px;justify-content:flex-start;">
+            <span class="badge">Cross-platform</span><span class="badge">UX design</span><span class="badge">Social Interaction</span>
+          </div>
+        </div>
+        <div class="abs glass-card col" style="left:0;top:169px;width:600px;height:204px;padding:40px;align-items:flex-start;">
+          <p style="width:516px;font-size:16px;text-align:left;line-height:24px;color:var(--ink);">Global sports social platform connecting athletes, organizations, and fans through social networking and community engagement experiences.</p>
+          <a class="btn btn-ghost compact" href="Sports Social Platform.html" style="margin-top:24px;">Explore<span class="arw"><svg viewBox="0 0 20 20" fill="none"><path d="M4 10h11M11 5l5 5-5 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== FOOTER (8667 / 268) ===== -->
+    <div data-footer="8667"></div>
+
+    <!-- ===== NAV ===== -->
+    <div data-nav="none"></div>
+
+  </div>
+</div>
+<script src="partials.js"></script>
+<script src="site.js"></script>
+<script src="sticky.js"></script>
+<script src="reveal.js"></script>
+</body>
+</html>

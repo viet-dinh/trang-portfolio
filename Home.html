@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Trang Nguyen — Home</title>
+<link rel="stylesheet" href="styles.css">
+<style>
+  /* Home-only helpers */
+  .hero-blob{ left:723px; top:104px; width:717px; height:796px; opacity:.4;
+    background:url(./assets/hero-blob.png) center/cover no-repeat; }
+  .orb{ border-radius:999px; background:var(--blur-orb); }
+  .portrait{ width:411px; height:542px; border-radius:50%;
+    background:url(./assets/hero-portrait.jpg) center/cover no-repeat; }
+  .proj-img{ width:736.667px; height:414px; border-radius:8px; overflow:hidden;
+    box-shadow:0 25px 50px -12px rgba(0,0,0,.25); }
+  .proj-img > div{ width:100%; height:100%; background-size:cover; background-position:center; }
+  .sig{ font-family:'Poppins',sans-serif; font-weight:500; color:#fff; }
+
+  /* gentle "cursor clicks the More about me button" loop */
+  #hero-cursor{ transform-origin:6px 6px; animation:heroGlideClick 5.5s ease-in-out infinite; }
+  @keyframes heroGlideClick{
+    0%,6%   { transform:translate(0,0) scale(1); }
+    34%     { transform:translate(-76px,-52px) scale(1); }
+    42%     { transform:translate(-76px,-52px) scale(.86); }
+    50%     { transform:translate(-76px,-52px) scale(1); }
+    62%     { transform:translate(-76px,-52px) scale(1); }
+    92%,100%{ transform:translate(0,0) scale(1); }
+  }
+  #about-cta{ animation:ctaPress 5.5s ease-in-out infinite; }
+  @keyframes ctaPress{
+    0%,40%   { background-color:transparent; transform:scale(1); }
+    44%,49%  { background-color:rgba(88,0,255,.08); transform:scale(.97); }
+    55%,100% { background-color:transparent; transform:scale(1); }
+  }
+  @media (prefers-reduced-motion: reduce){
+    #hero-cursor, #about-cta{ animation:none; }
+  }
+</style>
+</head>
+<body>
+<div id="scaler">
+  <div class="page" data-screen-label="Home" style="height:5268px;">
+
+    <!-- ============ SECTION 1 — HERO WRAPPER (0 / 900) ============ -->
+    <section class="abs" style="left:0;top:0;width:1440px;height:900px;overflow:hidden;background:radial-gradient(138.04% 110.44% at 10% 20%, rgba(88,0,255,0.08) 0%, rgba(88,0,255,0) 50%);">
+      <div class="abs hero-blob"></div>
+      <div class="abs orb" style="left:1080px;top:534px;width:720px;height:720px;"></div>
+
+      <!-- hero content container -->
+      <div class="abs" style="left:80px;top:156px;width:1280px;height:600px;">
+        <!-- LEFT greeting -->
+        <div class="abs col" style="left:0;top:0;width:845.333px;height:600px;justify-content:center;">
+          <div class="abs col" style="left:0;top:104px;width:845.333px;gap:12px;">
+            <span class="eyebrow ink" id="hero-eyebrow">Hello everyone ✨</span>
+            <h1 class="hero-name grad-text" id="hero-name" style="white-space:pre-line;">This is
+Thu Trang</h1>
+          </div>
+          <p class="abs" style="left:0;top:348px;width:845.333px;font-size:20px;line-height:30px;color:var(--ink);">A coder-turned-designer, bridging the gap between logic and aesthetics. Turning complex systems into experiences people can actually enjoy using.</p>
+          <div class="abs row" style="left:0;top:448px;gap:16px;">
+            <a class="btn btn-primary" href="#work">Explore My Works</a>
+            <a class="btn btn-outline" href="#contact">Get In Touch</a>
+          </div>
+        </div>
+        <!-- RIGHT portrait -->
+        <div class="abs col" style="left:869.333px;top:0;width:410.667px;height:600px;justify-content:center;align-items:center;gap:16px;">
+          <div class="portrait"></div>
+          <div class="abs" style="left:0;top:571px;width:410.667px;text-align:center;padding-top:20px;">
+            <span style="font-family:'Bodoni Moda',serif;font-style:italic;font-size:32px;line-height:41.6px;color:var(--near-black);">Product Designer</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- footer social cluster -->
+      <div class="abs row" style="left:80px;top:836px;width:1280px;height:16px;justify-content:space-between;align-items:flex-end;padding-bottom:0;">
+        <span style="opacity:.6;font-weight:500;font-size:12px;line-height:16px;color:var(--text-3);">© 2026 Trang Nguyen. All rights reserved.</span>
+        <div class="row" style="gap:32px;">
+          <a class="btn-link" href="#">Instagram</a>
+          <a class="btn-link" href="#">LinkedIn</a>
+          <a class="btn-link" href="#">Behance</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SECTION 2 — ABOUT INTRO (900 / 900) ============ -->
+    <section class="abs" style="left:0;top:900px;width:1440px;height:900px;overflow:hidden;">
+      <div class="abs col" style="left:200px;top:278px;width:1040px;height:344px;align-items:center;">
+        <div class="col" style="gap:12px;align-items:center;width:1040px;">
+          <span class="eyebrow blue" style="text-align:center;">About me</span>
+          <h2 style="font-weight:600;font-size:48px;text-align:center;line-height:60px;color:var(--ink);white-space:pre-line;">From the highlands to
+the world of Product Design</h2>
+        </div>
+        <p style="margin-top:40px;width:1040px;font-size:20px;text-align:center;line-height:30px;color:var(--ink);">I started as a developer, drawn to logic, systems, but eventually found the most joy in understanding people and designing experiences for them.</p>
+        <a id="about-cta" class="btn btn-ghost" href="About.html" style="margin-top:24px;">More about me<span class="arw"><svg viewBox="0 0 20 20" fill="none"><path d="M4 10h11M11 5l5 5-5 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
+      </div>
+      <!-- cursor speech bubble -->
+      <div id="hero-cursor" class="abs" style="left:789.784px;top:628.441px;width:197.216px;height:92.63px;">
+        <img class="abs mark-cursor" src="./assets/cursor-union.svg" alt="" style="left:0;top:0;width:197.216px;height:92.63px;">
+        <span class="abs sig" style="left:60px;top:57px;font-size:18px;line-height:1;">Trang Nguyen</span>
+      </div>
+    </section>
+
+    <!-- ============ SECTION 3 — PLAYGROUND / SELECTED WORK (1800 / 1700) ============ -->
+    <section id="work" class="abs" style="left:0;top:1800px;width:1440px;height:1700px;overflow:hidden;background:var(--hero-radial);">
+      <div class="abs orb" style="left:-280px;top:1229px;width:720px;height:720px;"></div>
+
+      <!-- title -->
+      <div class="abs col" style="left:80px;top:80px;width:1280px;gap:8px;">
+        <h2 style="font-weight:600;font-size:48px;line-height:60px;color:var(--ink);">Selected work</h2>
+        <p style="width:1223px;font-size:20px;line-height:30px;color:var(--text-2);">A few projects that shaped the way I think about product strategy, systems design, and collaboration across global teams.</p>
+      </div>
+
+      <!-- project block -->
+      <div class="abs" style="left:80px;top:218px;width:1280px;height:1402px;">
+
+        <!-- Project: Social Travel (media left, content right) -->
+        <div class="abs" style="left:0;top:0;width:1280px;height:414px;">
+          <div class="abs proj-img" style="left:0;top:0;"><div style="background-image:url(./assets/proj-social-travel.png);"></div></div>
+          <div class="abs col" style="left:760.667px;top:41px;width:519.333px;align-items:flex-end;">
+            <span style="font-weight:500;font-size:14px;line-height:20px;color:var(--blue-label);">Highlight Projects</span>
+            <span style="font-weight:500;font-size:40px;line-height:48px;letter-spacing:-.02em;color:var(--ink);">Social Travel Platform</span>
+            <div class="row" style="gap:8px;margin-top:8px;justify-content:flex-end;">
+              <span class="badge">Cross-platform</span>
+              <span class="badge">Product Scalability</span>
+              <span class="badge">E-commerce Experience</span>
+            </div>
+          </div>
+          <div class="abs glass-card col" style="left:680px;top:169px;width:600px;height:204px;padding:40px;align-items:flex-end;">
+            <p style="width:516px;font-size:16px;text-align:right;line-height:24px;color:var(--ink);">Social travel platform integrating e-commerce, restaurant booking, and multi-service travel experiences across web and mobile applications.</p>
+            <a class="btn btn-ghost compact" href="Social Travel Platform.html" style="margin-top:24px;">Explore<span class="arw"><svg viewBox="0 0 20 20" fill="none"><path d="M4 10h11M11 5l5 5-5 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
+          </div>
+        </div>
+
+        <!-- Project: ERP (media right, content left) -->
+        <div class="abs" style="left:0;top:494px;width:1280px;height:414px;">
+          <div class="abs proj-img" style="left:543.333px;top:0;"><div style="background-image:url(./assets/proj-erp.png);"></div></div>
+          <div class="abs col" style="left:0;top:41px;width:519.333px;align-items:flex-start;">
+            <span style="font-weight:500;font-size:14px;line-height:20px;color:var(--blue-label);">Highlight Projects</span>
+            <span style="font-weight:500;font-size:40px;line-height:48px;letter-spacing:-.02em;color:var(--ink);">ERP Systems</span>
+            <div class="row" style="gap:8px;margin-top:8px;">
+              <span class="badge">Enterprise UX</span>
+              <span class="badge">Operational Systems</span>
+              <span class="badge">Workflow Optimization</span>
+            </div>
+          </div>
+          <div class="abs glass-card col" style="left:0;top:169px;width:600px;height:204px;padding:40px;align-items:flex-start;">
+            <p style="width:516px;font-size:16px;line-height:24px;color:var(--ink);">A large-scale real estate management platform supporting HRM, CRM, CMS, and Sales Cart workflows across operational and employee management systems.</p>
+            <a class="btn btn-ghost compact" href="Real Estate ERP.html" style="margin-top:24px;">Explore<span class="arw"><svg viewBox="0 0 20 20" fill="none"><path d="M4 10h11M11 5l5 5-5 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
+          </div>
+        </div>
+
+        <!-- Project: Sports (media left, content right) -->
+        <div class="abs" style="left:0;top:988px;width:1280px;height:414px;">
+          <div class="abs proj-img" style="left:0;top:0;"><div style="background-image:url(./assets/proj-sports.png);"></div></div>
+          <div class="abs col" style="left:760.667px;top:41px;width:519.333px;align-items:flex-end;">
+            <span style="font-weight:500;font-size:14px;line-height:20px;color:var(--blue-label);">Highlight Projects</span>
+            <span style="font-weight:500;font-size:40px;line-height:48px;letter-spacing:-.02em;color:var(--ink);">Sports Social Platform</span>
+            <div class="row" style="gap:8px;margin-top:8px;justify-content:flex-end;">
+              <span class="badge">Cross-platform</span>
+              <span class="badge">UX design</span>
+              <span class="badge">Social Interaction</span>
+            </div>
+          </div>
+          <div class="abs glass-card col" style="left:680px;top:169px;width:600px;height:204px;padding:40px;align-items:flex-end;">
+            <p style="width:516px;font-size:16px;text-align:right;line-height:24px;color:var(--ink);">Global sports social platform connecting athletes, organizations, and fans through social networking and community engagement experiences.</p>
+            <a class="btn btn-ghost compact" href="Sports Social Platform.html" style="margin-top:24px;">Explore<span class="arw"><svg viewBox="0 0 20 20" fill="none"><path d="M4 10h11M11 5l5 5-5 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SECTION 4 — QUOTE (3500 / 600) ============ -->
+    <section class="abs" style="left:0;top:3500px;width:1440px;height:600px;overflow:hidden;">
+      <div class="abs col" style="left:120px;top:200px;width:1200px;align-items:center;">
+        <p style="width:1200px;font-family:'Baskervville',serif;font-weight:700;font-style:italic;font-size:48px;text-align:center;line-height:64px;color:var(--ink);">“ Design, to me, is not about decorating interfaces.  It’s about how systems communicate with people.”</p>
+        <div class="row" style="margin-top:40px;gap:24px;align-items:center;">
+          <span style="width:80px;height:1px;background:var(--divider);"></span>
+          <span style="font-size:24px;line-height:32px;color:var(--near-black);">Trang Nguyen</span>
+          <span style="width:80px;height:1px;background:var(--divider);"></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SECTION 5 — CONTACT (4100 / 900) ============ -->
+    <section id="contact" class="abs" style="left:0;top:4100px;width:1440px;height:900px;overflow:hidden;background:radial-gradient(356.98% 155.25% at 110.07% -9.49%, rgba(88,0,255,0.08) 0%, rgba(88,0,255,0) 50%);">
+      <div class="abs col" style="left:120px;top:281px;width:1200px;align-items:center;">
+        <div class="col" style="gap:12px;align-items:center;width:1200px;">
+          <span class="eyebrow blue" style="text-align:center;">Contact</span>
+          <h2 style="font-weight:600;font-size:48px;text-align:center;line-height:60px;color:var(--ink);">Let’s build something meaningful together</h2>
+        </div>
+        <p style="margin-top:40px;width:1200px;font-size:20px;text-align:center;line-height:30px;color:var(--ink);white-space:pre-line;">I’m always excited about thoughtful products, challenging systems, and teams that truly value collaboration.
+If you think we could create something interesting together, I’d love to connect.</p>
+        <div class="col" style="margin-top:40px;gap:8px;align-items:flex-start;">
+          <div class="row" style="gap:8px;align-items:center;">
+            <span class="cicon" style="width:24px;height:24px;color:var(--ink);-webkit-mask-image:url(&quot;data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='black' d='M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.2.2 2.4.6 3.6.1.4 0 .7-.2 1z'/%3E%3C/svg%3E&quot;);mask-image:url(&quot;data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='black' d='M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.2.2 2.4.6 3.6.1.4 0 .7-.2 1z'/%3E%3C/svg%3E&quot;);"></span>
+            <span style="font-size:20px;line-height:30px;color:var(--ink);">0964 305 104</span>
+          </div>
+          <div class="row" style="gap:8px;align-items:center;">
+            <span class="cicon" style="width:24px;height:24px;color:var(--ink);-webkit-mask-image:url(&quot;data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='black' d='M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2zm8 7L4 6.5V8l8 4.5L20 8V6.5L12 11z'/%3E%3C/svg%3E&quot;);mask-image:url(&quot;data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='black' d='M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2zm8 7L4 6.5V8l8 4.5L20 8V6.5L12 11z'/%3E%3C/svg%3E&quot;);"></span>
+            <span style="font-size:20px;line-height:30px;color:var(--ink);">thutrang19972000@gmail.com</span>
+          </div>
+          <div class="row" style="gap:8px;align-items:center;">
+            <span class="cicon" style="width:24px;height:24px;color:var(--ink);-webkit-mask-image:url(&quot;data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='black' d='M12 2C8.1 2 5 5.1 5 9c0 5.2 7 13 7 13s7-7.8 7-13c0-3.9-3.1-7-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z'/%3E%3C/svg%3E&quot;);mask-image:url(&quot;data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='black' d='M12 2C8.1 2 5 5.1 5 9c0 5.2 7 13 7 13s7-7.8 7-13c0-3.9-3.1-7-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z'/%3E%3C/svg%3E&quot;);"></span>
+            <span style="font-size:20px;line-height:30px;color:var(--ink);">Ho Chi Minh City, Vietnam</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FOOTER ============ -->
+    <div data-footer="5000"></div>
+
+    <!-- ============ TOP NAVIGATION (overlay) ============ -->
+    <div data-nav="home"></div>
+
+  </div>
+</div>
+<button id="to-top" aria-label="Scroll to top" title="Back to top">
+  <svg viewBox="0 0 24 24" fill="none"><path d="M12 19V5M5 12l7-7 7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+</button>
+<style>
+  #to-top{ position:fixed; right:32px; bottom:32px; z-index:1100; width:52px; height:52px;
+    border:none; border-radius:999px; background:var(--violet); color:#fff; cursor:pointer;
+    display:flex; align-items:center; justify-content:center; padding:0;
+    box-shadow:0 10px 28px rgba(88,0,255,.35);
+    opacity:0; transform:translateY(16px) scale(.9); pointer-events:none;
+    transition:opacity .3s ease, transform .3s ease, background-color .2s ease; }
+  #to-top.show{ opacity:1; transform:none; pointer-events:auto; }
+  #to-top:hover{ background:rgb(79,57,246); transform:translateY(-2px); }
+  #to-top svg{ width:24px; height:24px; }
+  @media (prefers-reduced-motion: reduce){ #to-top{ transition:opacity .2s ease; } }
+</style>
+<script>
+  (function(){
+    var btn = document.getElementById('to-top');
+    function onScroll(){
+      if (window.scrollY > 600) btn.classList.add('show');
+      else btn.classList.remove('show');
+    }
+    btn.addEventListener('click', function(){
+      window.scrollTo({ top:0, behavior:'smooth' });
+    });
+    window.addEventListener('scroll', onScroll, { passive:true });
+    onScroll();
+  })();
+</script>
+<script>
+  /* Hero typewriter: "Hello everyone ✨" types in a continuous loop;
+     "This is\nThu Trang" types once after the first cycle. */
+  (function(){
+    var eyebrow = document.getElementById('hero-eyebrow');
+    var name = document.getElementById('hero-name');
+    if (!eyebrow || !name) return;
+    var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var eyebrowText = 'Hello everyone ✨';
+    var nameText = 'This is\nThu Trang';
+    if (reduce){
+      eyebrow.textContent = eyebrowText;
+      name.textContent = nameText;
+      return;
+    }
+    eyebrow.textContent = '';
+    name.textContent = '';
+
+    function typeInto(el, text, speed, done){
+      el.classList.add('tw-caret');
+      var i = 0;
+      (function step(){
+        if (i <= text.length){
+          el.textContent = text.slice(0, i);
+          i++;
+          setTimeout(step, speed);
+        } else if (done){ done(); }
+      })();
+    }
+
+    // Continuous loop for the eyebrow: type → hold → clear → pause → type again.
+    function loopEyebrow(){
+      typeInto(eyebrow, eyebrowText, 55, function(){
+        setTimeout(function(){
+          eyebrow.textContent = '';        // clear instantly
+          setTimeout(loopEyebrow, 600);    // pause, then retype from the start
+        }, 1600);
+      });
+    }
+
+    setTimeout(function(){
+      // First eyebrow cycle, then kick off the name, then loop the eyebrow.
+      typeInto(eyebrow, eyebrowText, 55, function(){
+        setTimeout(function(){
+          typeInto(name, nameText, 90, function(){
+            name.classList.remove('tw-caret');
+          });
+        }, 220);
+        // hold the completed greeting, then clear + loop
+        setTimeout(function(){
+          eyebrow.textContent = '';
+          setTimeout(loopEyebrow, 600);
+        }, 1600);
+      });
+    }, 350);
+  })();
+</script>
+<script src="partials.js"></script>
+<script src="site.js"></script>
+<script src="reveal.js"></script>
+</body>
+</html>

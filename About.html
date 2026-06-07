@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Trang Nguyen — About Me</title>
+<link rel="stylesheet" href="styles.css">
+<style>
+  /* stat card */
+  .stat{ position:relative; width:322px; height:156px; border-radius:20px; overflow:hidden; }
+  .stat .glass{ position:absolute; inset:0; border-radius:20px; padding:24px 40px; }
+  .stat .lbl{ font-weight:500; font-size:24px; line-height:32px; color:#2C3E50; }
+  .stat .val{ margin-top:12px; font-weight:700; font-size:48px; line-height:60px; color:#2C3E50; }
+
+  /* DNA glass card */
+  .dna{ position:relative; width:384px; height:236px; border-radius:24px; overflow:hidden;
+    border:2px solid transparent;
+    background:radial-gradient(356.98% 155.25% at 110.07% -9.49%, rgba(88,0,255,0.08) 0%, rgba(88,0,255,0) 50%);
+    backdrop-filter:blur(12px); -webkit-backdrop-filter:blur(12px); padding:40px; }
+  .dna::before{ content:""; position:absolute; inset:0; border-radius:24px; padding:2px; pointer-events:none; opacity:0.1;
+    background:linear-gradient(to top right, rgba(88,0,255,1) 0%, rgba(88,0,255,0) 100%);
+    -webkit-mask:linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+    -webkit-mask-composite:xor; mask:linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+    mask-composite:exclude; }
+  .dna > *{ position:relative; }
+  .dna h3{ font-weight:500; font-size:24px; line-height:32px; color:#2C3E50; }
+  .dna p{ margin-top:24px; font-size:16px; line-height:24px; color:var(--ink); }
+
+  /* timeline */
+  .tl-item{ position:relative; width:768px; height:214px; padding:0 48px 48px 48px; box-sizing:border-box; }
+  .tl-dot{ position:absolute; left:0; top:12px; width:12px; height:12px; border-radius:9999px;
+    background:rgb(88,0,255); box-shadow:0 0 10px rgba(88,0,255,.5); }
+  .tl-rail{ position:absolute; left:5px; top:24px; width:2px; height:170px;
+    background:linear-gradient(rgba(88,0,255,0) 0%, rgb(88,0,255) 50%, rgba(88,0,255,0) 100%); }
+  .tl-head{ display:flex; flex-direction:row; justify-content:space-between; align-items:center; height:36px; }
+  .tl-role{ font-family:'Poppins'; font-weight:500; font-size:24px; line-height:32px; color:#2C3E50; }
+  .tl-date{ font-family:'Poppins'; font-weight:500; font-size:16px; line-height:24px; color:rgb(88,0,255);
+    background:rgba(88,0,255,.08); border-radius:6px; padding:6px 12px; white-space:nowrap; }
+  .tl-co{ padding-bottom:8px; font-family:'Poppins'; font-size:20px; line-height:30px; color:rgb(65,71,80); }
+  .tl-desc{ padding:8px 0; font-family:'Poppins'; font-size:18px; line-height:28px; color:rgb(65,71,80); }
+
+  /* carousels */
+  .carousel{ width:1440px; overflow:hidden; }
+  .carousel .track{ display:flex; flex-direction:row; gap:24px; align-items:center; width:max-content; will-change:transform; }
+  .jcard{ width:400px; height:360px; border-radius:10px; overflow:hidden; flex:none;
+    backdrop-filter:blur(40px); -webkit-backdrop-filter:blur(40px);
+    display:flex; align-items:center; justify-content:center; }
+  .jcard .inner{ width:368px; height:328px; border-radius:8px;
+    background-size:cover; background-position:center; }
+  .bcard{ width:568.889px; height:320px; border-radius:20px; flex:none; box-shadow:0 4px 16px rgba(0,0,0,.02);
+    background-size:cover; background-position:center; }
+</style>
+</head>
+<body>
+<div id="scaler">
+  <div class="page" data-screen-label="About Me" style="height:4378px;">
+
+    <!-- decorative orb — between My Journey & My DNA, pushed to top-left corner -->
+    <div class="abs" style="left:-218px;top:1450px;width:437px;height:437px;border-radius:999px;background:var(--blur-orb);"></div>
+
+    <!-- ===== HERO — My Story (0 / 828) ===== -->
+    <section class="abs" style="left:0;top:0;width:1440px;height:828px;overflow:hidden;background:radial-gradient(138.04% 110.44% at 10% 20%, rgba(88,0,255,0.08) 0%, rgba(88,0,255,0) 50%);">
+      <div class="abs col" style="left:120px;top:200px;width:1200px;height:548px;justify-content:center;align-items:center;">
+        <div class="col" style="gap:12px;align-items:center;width:1200px;">
+          <span class="eyebrow ink" style="text-align:center;">My Story</span>
+          <h1 style="font-family:'Baskervville',serif;font-weight:700;font-style:italic;font-synthesis:weight;font-size:64px;text-align:center;line-height:120%;letter-spacing:-1px;white-space:pre-line;background:linear-gradient(105deg, #5800FF 0%, #E900FF 48.96%, #FFC600 100%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:transparent;">The Hybrid Designer: 
+Where Code Meets Creativity</h1>
+        </div>
+        <div class="col" style="margin-top:40px;width:1200px;gap:12px;">
+          <p style="font-size:20px;text-align:center;line-height:30px;color:var(--ink);">I’m a girl from the windy highlands of Đắk Lắk.</p>
+          <p style="font-size:20px;text-align:center;line-height:30px;color:var(--ink);">After graduating with a degree in Computer Science, I began my career as a Front-end Developer, spending countless hours working with code, frameworks, and the technical side of digital products.</p>
+          <p style="font-size:20px;text-align:center;line-height:30px;color:var(--ink);">Along the way, I noticed something interesting: Designers and Developers often speak different languages. A beautiful design isn't always easy to build, and a technically perfect product doesn't always create a great user experience.</p>
+          <p style="font-size:20px;text-align:center;line-height:30px;color:var(--ink);">At first, I started learning UI/UX simply to become a better developer. But the more I explored the world of design, the more fascinated I became by its ability to turn complex systems into experiences that feel intuitive and human.</p>
+          <p style="font-size:20px;text-align:center;line-height:30px;color:var(--ink);">Today, I still consider myself a Hybrid Designer — someone who combines the logical mindset of an engineer with the empathy of a designer to create products that are not only beautiful, but also scalable, practical, and meaningful.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== SHOWCASE — My Journey (828 / 840) ===== -->
+    <section class="abs" style="left:0;top:828px;width:1440px;height:840px;overflow:hidden;">
+      <div class="abs orb" style="left:-358px;top:482px;width:715px;height:715px;border-radius:999px;background:var(--blur-orb);"></div>
+      <h2 class="abs" style="left:0;top:160px;width:1440px;text-align:center;font-weight:600;font-size:48px;line-height:60px;color:var(--ink);">My Journey</h2>
+      <!-- stat cards -->
+      <div class="abs row" style="left:40px;top:284px;width:1360px;gap:24px;justify-content:center;align-items:center;">
+        <div class="stat" style="background:rgba(255,209,102,0.10);backdrop-filter:blur(40px);-webkit-backdrop-filter:blur(40px);"><div class="glass"><div class="lbl">Work Exps</div><div class="val">4+</div></div></div>
+        <div class="stat" style="background:rgba(56,189,248,0.10);backdrop-filter:blur(40px);-webkit-backdrop-filter:blur(40px);"><div class="glass"><div class="lbl">Years as FE</div><div class="val">2+</div></div></div>
+        <div class="stat" style="background:rgba(192,132,252,0.10);backdrop-filter:blur(40px);-webkit-backdrop-filter:blur(40px);"><div class="glass"><div class="lbl">Projects</div><div class="val">12+</div></div></div>
+        <div class="stat" style="background:rgba(255,154,158,0.10);backdrop-filter:blur(40px);-webkit-backdrop-filter:blur(40px);"><div class="glass"><div class="lbl">Screens</div><div class="val">3000+</div></div></div>
+      </div>
+      <!-- journey carousel -->
+      <div class="abs carousel" style="left:0;top:480px;">
+        <div class="track" data-marquee="left" data-speed="45">
+          <div class="jcard" style="background:rgba(56,189,248,0.10);"><div class="inner" style="background-image:url(./assets/journey/j1.png);"></div></div>
+          <div class="jcard" style="background:rgba(192,132,252,0.10);"><div class="inner" style="background-image:url(./assets/journey/j2.png);"></div></div>
+          <div class="jcard" style="background:rgba(255,154,158,0.10);"><div class="inner" style="background-image:url(./assets/journey/j3.png);"></div></div>
+          <div class="jcard" style="background:rgba(255,209,102,0.10);"><div class="inner" style="background-image:url(./assets/journey/j4.png);"></div></div>
+          <div class="jcard" style="background:rgba(192,132,252,0.10);"><div class="inner" style="background-image:url(./assets/journey/j5.png);"></div></div>
+          <div class="jcard" style="background:rgba(56,189,248,0.10);"><div class="inner" style="background-image:url(./assets/journey/j6.png);"></div></div>
+          <div class="jcard" style="background:rgba(56,189,248,0.10);"><div class="inner" style="background-image:url(./assets/journey/j7.png);"></div></div>
+          <div class="jcard" style="background:rgba(255,209,102,0.10);"><div class="inner" style="background-image:url(./assets/journey/j8.png);"></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== MY DNA (1668 / 560) ===== -->
+    <section class="abs" style="left:0;top:1668px;width:1440px;height:560px;overflow:hidden;">
+      <div class="abs col" style="left:120px;top:160px;width:1200px;align-items:center;">
+        <h2 style="font-weight:600;font-size:48px;line-height:60px;text-align:center;color:var(--ink);">My DNA</h2>
+        <div class="row" style="margin-top:40px;gap:24px;">
+          <div class="dna">
+            <h3>Engineering Logic</h3>
+            <p>I understand data structures, responsive grids, and browser constraints. My designs are built with implementation in mind.</p>
+          </div>
+          <div class="dna">
+            <h3>Design Empathy</h3>
+            <p>I put users at the core. I balance visual excellence with practical functionality in every product I touch.</p>
+          </div>
+          <div class="dna">
+            <h3>The Handoff Bridge</h3>
+            <p>I speak the language of both Designers and Developers, ensuring smooth collaboration and pixel-perfect results from day one.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== PROFESSIONAL MILESTONES (2228 / 886) ===== -->
+    <section class="abs" style="left:0;top:2228px;width:1440px;height:862px;overflow:hidden;background:radial-gradient(356.98% 155.25% at 110.07% -9.49%, rgba(88,0,255,0.08) 0%, rgba(88,0,255,0) 50%);">
+      <div class="abs orb" style="left:-239px;top:647px;width:477px;height:477px;border-radius:999px;background:var(--blur-orb);"></div>
+      <h2 class="abs" style="left:120px;top:80px;width:1200px;text-align:center;font-weight:600;font-size:48px;line-height:60px;color:#2C3E50;">Professional Milestones</h2>
+      <div class="abs col" style="left:336px;top:220px;width:768px;">
+        <div class="tl-item">
+          <div class="tl-dot"></div><div class="tl-rail"></div>
+          <div class="tl-head"><span class="tl-role">Product Designer</span><span class="tl-date">2022 - now</span></div>
+          <div class="tl-co">TMA Solutions</div>
+          <p class="tl-desc">Designed enterprise and consumer-facing digital products across sports, travel, ERP, operational, and social platforms for global clients and cross-functional teams.</p>
+        </div>
+        <div class="tl-item">
+          <div class="tl-dot"></div><div class="tl-rail"></div>
+          <div class="tl-head"><span class="tl-role">UI/UX Designer</span><span class="tl-date">2021 — 2023</span></div>
+          <div class="tl-co">Ari Technology</div>
+          <p class="tl-desc">Designed web and mobile experiences across rental accommodation and B2B e-commerce platforms, focusing on usability and workflow optimization.</p>
+        </div>
+        <div class="tl-item">
+          <div class="tl-dot"></div><div class="tl-rail"></div>
+          <div class="tl-head"><span class="tl-role">Front End Developer</span><span class="tl-date">2020 — 2021</span></div>
+          <div class="tl-co">Ari Technology</div>
+          <p class="tl-desc">Developed responsive web systems using Angular, HTML, and CSS, building strong understanding of implementation and design feasibility.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== THE BATTLES THAT SHAPED ME (3090 / 1020) ===== -->
+    <section class="abs" style="left:0;top:3090px;width:1440px;height:1020px;overflow:hidden;">
+      <h2 class="abs" style="left:80px;top:120px;width:1280px;text-align:center;font-weight:600;font-size:48px;line-height:60px;color:#2C3E50;">The Battles That Shaped Me</h2>
+      <div class="abs carousel" style="left:0;top:236px;">
+        <div class="track" data-marquee="left" data-speed="50">
+          <div class="bcard" style="background-image:url(./assets/battles/weplay.png);"></div>
+          <div class="bcard" style="background-image:url(./assets/battles/shop.png);"></div>
+          <div class="bcard" style="background-image:url(./assets/battles/tv.png);"></div>
+          <div class="bcard" style="background-image:url(./assets/battles/umood.png);"></div>
+        </div>
+      </div>
+      <div class="abs carousel" style="left:0;top:580px;">
+        <div class="track" data-marquee="right" data-speed="50">
+          <div class="bcard" style="background-image:url(./assets/battles/erp.png);"></div>
+          <div class="bcard" style="background-image:url(./assets/battles/mcare.png);"></div>
+          <div class="bcard" style="background-image:url(./assets/battles/game.png);"></div>
+          <div class="bcard" style="background-image:url(./assets/battles/weplay-match.png);"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== FOOTER (4110 / 268) ===== -->
+    <div data-footer="4110"></div>
+
+    <!-- ===== NAV ===== -->
+    <div data-nav="about"></div>
+
+  </div>
+</div>
+<script src="partials.js"></script>
+<script src="carousel.js"></script>
+<script src="site.js"></script>
+<script src="reveal.js"></script>
+</body>
+</html>

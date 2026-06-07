@@ -1,0 +1,189 @@
+/* ============================================================
+   Trang Nguyen — Portfolio. Design tokens + shared components
+   Recreated 1:1 from Figma "Porfolio - TN"
+   ============================================================ */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Bodoni+Moda:ital,opsz,wght@1,6..96,400;1,6..96,500;1,6..96,600;1,6..96,700;1,6..96,800;1,6..96,900&family=JetBrains+Mono:wght@700&family=Baskervville:ital@0;1&family=Manrope:wght@500;600;700&family=Hanken+Grotesk:wght@400;500;600&family=Bricolage+Grotesque:wght@600;700&family=Open+Sans:wght@600;700&family=Playfair+Display:ital,wght@1,700;1,800;1,900&family=Dancing+Script:wght@600;700&display=swap');
+
+:root{
+  /* Colors (from Figma metadata) */
+  --ink:        rgb(44,62,80);     /* primary text/fill */
+  --violet:     rgb(88,0,255);     /* brand primary */
+  --violet-2:   rgb(79,57,246);
+  --blue-label: rgb(75,120,172);   /* section eyebrows / "Highlight Projects" */
+  --text-2:     rgb(65,71,80);
+  --text-3:     rgb(86,101,115);
+  --near-black: rgb(26,28,28);
+  --divider:    rgb(196,199,199);
+  --white:      rgb(255,255,255);
+  --badge-bg:   rgba(44,62,80,0.06);
+  --glass-bg:   rgba(255,255,255,0.4);
+  --glass-bd:   rgba(88,0,255,0.1);
+  --brand-grad: linear-gradient(180deg, rgb(88,0,255) 0%, rgb(233,0,255) 49%, rgb(255,198,0) 100%);
+  --hero-radial: radial-gradient(rgba(88,0,255,0.08) 0%, rgba(88,0,255,0) 50%);
+  --blur-orb:   radial-gradient(50% 50% at 50% 50%, rgba(88,0,255,0.10) 0%, rgba(88,0,255,0) 100%);
+}
+
+*{ margin:0; padding:0; box-sizing:border-box; }
+html,body{ background:#fff; }
+body{
+  font-family:'Poppins',sans-serif;
+  color:var(--ink);
+  -webkit-font-smoothing:antialiased;
+  text-rendering:optimizeLegibility;
+}
+a{ text-decoration:none; color:inherit; }
+img{ display:block; }
+
+/* Scaling shell — fixed 1440 canvas scaled to viewport width.
+   overflow:clip (not hidden) clips the un-scaled layout height WITHOUT
+   becoming a scroll container, so position:sticky still works inside. */
+#scaler{ position:relative; width:100%; overflow:clip; }
+.page{ position:relative; width:1440px; transform-origin:top left; background:#fff; }
+
+/* sticky case-study section title (pinned via sticky.js — see [data-sticky-title]) */
+.cs-h2.sticky{ z-index:5; }
+
+/* ---------- Eyebrow (JetBrains Mono) ---------- */
+.eyebrow{ font-family:'JetBrains Mono',monospace; font-weight:700; font-size:24px; line-height:1; }
+
+/* Default H2 heading (Poppins 48/600/60, text-primary). Inline styles or
+   special headings (e.g. the 64px related-stories title) override this. */
+h2{ font-family:'Poppins',sans-serif; font-weight:600; font-size:48px; line-height:60px; color:#2C3E50; }
+
+/* ---------- Buttons ---------- */
+.btn{ display:inline-flex; align-items:center; justify-content:center; gap:6px;
+  border-radius:999px; font-family:'Poppins',sans-serif; font-weight:500; font-size:16px;
+  line-height:24px; cursor:pointer; border:none; white-space:nowrap;
+  transition:transform .18s ease, box-shadow .25s ease, background-color .2s ease, color .2s ease; }
+.btn-primary{ background:var(--violet); color:#fff; padding:12px 32px; }
+.btn-primary:hover{ background:rgb(79,57,246); box-shadow:0 10px 28px rgba(88,0,255,.35); transform:translateY(-1px); }
+.btn-outline{ background:#fff; color:var(--violet); border:1px solid var(--violet); padding:12px 32px;
+  box-shadow:0 5px 18px rgba(88,0,255,.12); }
+.btn-outline:hover{ background:var(--violet); color:#fff; box-shadow:0 10px 26px rgba(88,0,255,.28); transform:translateY(-1px); }
+.btn-ghost{ background:transparent; color:var(--violet); padding:12px 32px; }
+.btn-ghost .arw{ transition:transform .2s ease; }
+.btn-ghost:hover .arw{ transform:translateX(4px); }
+.btn-ghost.compact{ padding:0; gap:6px; height:24px; }
+
+/* ---------- Link (footer social) ---------- */
+.btn-link{ font-family:'Poppins'; font-weight:500; font-size:12px; line-height:16px; color:var(--ink);
+  transition:color .2s ease; }
+.btn-link:hover{ color:var(--violet); }
+
+/* ---------- Badge / chip ---------- */
+.badge{ display:inline-flex; align-items:center; justify-content:center;
+  height:32px; padding:8px 12px; border-radius:8px; background:var(--badge-bg);
+  font-family:'Poppins'; font-weight:500; font-size:12px; line-height:16px; color:var(--ink); }
+
+/* ---------- Glass card ---------- */
+.glass-card{ border-radius:20px; background:var(--glass-bg); border:2px solid var(--glass-bd);
+  backdrop-filter:blur(24px); -webkit-backdrop-filter:blur(24px); }
+
+/* ---------- Navigation ---------- */
+.topnav{ position:absolute; left:0; top:0; width:1440px; height:122px; z-index:50;
+  padding:24px 40px; display:flex; justify-content:center; }
+.nav-pill{ width:1360px; height:74px; border-radius:9999px; background:rgba(255,255,255,0.55);
+  border:1px solid rgba(255,255,255,0.6); backdrop-filter:blur(24px); -webkit-backdrop-filter:blur(24px);
+  box-shadow:0 8px 32px rgba(0,0,0,0.05); display:flex; align-items:center; justify-content:space-between;
+  padding:12px 32px; }
+.nav-links{ display:flex; align-items:center; gap:27.3px; }
+.nav-links a{ font-family:'Poppins'; font-weight:500; font-size:16px; line-height:24px; color:var(--ink);
+  transition:color .2s ease, transform .2s ease; }
+.nav-links a:hover{ color:var(--violet); }
+.nav-links a.active{ font-weight:700; color:var(--violet); }
+.nav-right{ display:flex; align-items:center; gap:20px; }
+.nav-globe{ width:20px; height:20px; color:rgb(85,85,85); cursor:pointer; transition:color .2s ease; }
+.nav-globe:hover{ color:var(--violet); }
+
+/* ---------- Brand logo gradient mark ---------- */
+.logo-mark{ display:block; }
+.logo-mark path{ fill:url(#brandGrad); }
+
+/* footer logo wordmark */
+.brand-word{ font-family:'Baskervville',serif; font-weight:700; font-size:40px; line-height:1;
+  background:linear-gradient(105deg, #5800FF 0%, #E900FF 48.96%, #FFC600 100%);
+  -webkit-background-clip:text; background-clip:text; -webkit-text-fill-color:transparent; color:transparent; }
+
+/* eyebrow color variants */
+.eyebrow.ink{ color:var(--ink); }
+.eyebrow.blue{ color:var(--blue-label); }
+
+/* Hero name */
+.hero-name{ font-family:'Bodoni Moda',serif; font-style:italic; font-weight:800; font-size:84px;
+  line-height:92px; letter-spacing:-1.28px; color:var(--ink); }
+/* gradient-clipped display text */
+.grad-text{ background:linear-gradient(105deg, #5800FF 0%, #E900FF 48.96%);
+  -webkit-background-clip:text; background-clip:text;
+  -webkit-text-fill-color:transparent; color:transparent; }
+/* typewriter caret */
+.tw-caret::after{ content:''; display:inline-block; width:0.06em; height:1em;
+  background:currentColor; margin-left:0.04em; vertical-align:-0.12em;
+  animation:tw-blink 0.9s steps(1) infinite; }
+.hero-name.tw-caret::after{ background:#E900FF; height:0.82em; vertical-align:0; }
+@keyframes tw-blink{ 0%,50%{ opacity:1; } 50.01%,100%{ opacity:0; } }
+@media (prefers-reduced-motion: reduce){ .tw-caret::after{ animation:none; opacity:0; } }
+/* soft glow orbs ("Overlay+Blur" in Figma) */
+.orb{ border-radius:999px; background:var(--blur-orb); filter:blur(75px); }
+
+/* utility */
+.abs{ position:absolute; }
+.col{ display:flex; flex-direction:column; }
+.row{ display:flex; flex-direction:row; }
+
+/* gradient brand marks — gradient is baked into the SVG file, used as <img> */
+.mark{ display:block; }
+/* cursor speech bubble keeps a drop shadow */
+img.mark-cursor{ filter:drop-shadow(0 10.663px 21.326px rgba(0,0,0,0.21)); }
+
+/* contact glyph icons (filled, inherit color via background) */
+.cicon{ display:inline-block; background:currentColor;
+  -webkit-mask-repeat:no-repeat; mask-repeat:no-repeat;
+  -webkit-mask-position:center; mask-position:center;
+  -webkit-mask-size:contain; mask-size:contain; }
+
+/* arrow used in ghost buttons */
+.arw{ display:inline-block; width:20px; height:20px; flex:none; }
+.arw svg{ display:block; width:100%; height:100%; }
+
+/* ===== Scroll reveal ===== */
+.reveal{ opacity:0; transform:translateY(56px) scale(.985); filter:blur(6px);
+  will-change:opacity,transform,filter; }
+.reveal.reveal-tr{ transition:opacity .8s ease, transform .85s cubic-bezier(.16,.84,.34,1), filter .8s ease; }
+.reveal.in{ opacity:1; transform:none; filter:none; }
+@media (prefers-reduced-motion: reduce){
+  .reveal{ opacity:1 !important; transform:none !important; filter:none !important; transition:none !important; }
+}
+
+/* ===== Case-study shared ===== */
+.cs-img{ border-radius:24px; background-size:cover; background-position:center; }
+.cs-h2{ font-family:'Poppins',sans-serif; font-weight:600; font-size:48px; line-height:60px; color:#2C3E50; }
+.cs-body{ font-size:20px; line-height:30px; color:var(--ink); white-space:pre-line; }
+.dv-label{ font-size:16px; line-height:24px; color:var(--text-3); }
+.dv-value{ margin-top:8px; font-weight:500; font-size:18px; line-height:28px; color:var(--violet); }
+/* challenge row */
+.chal{ position:relative; width:1062px; display:flex; gap:40px; }
+.chal .lead{ width:300px; font-size:20px; line-height:30px; color:rgba(44,62,80,.8); }
+.chal .divider{ width:1px; align-self:stretch; background:rgb(229,231,235); }
+.chal .body{ width:681px; font-size:20px; line-height:30px; color:var(--ink); }
+/* related project media */
+.rel-img{ width:725px; height:414px; border-radius:8px; overflow:hidden;
+  box-shadow:0 25px 50px -12px rgba(0,0,0,.25); background-size:cover; background-position:center; }
+/* vertical process (ERP) */
+.step{ display:flex; flex-direction:row; gap:20px; align-items:center; width:1120px; }
+.step .circle{ width:158px; height:158px; flex:none; border-radius:999px; background:rgb(224,231,255);
+  box-shadow:0 2px 10px rgba(0,0,0,.1); display:flex; align-items:center; justify-content:center; }
+.step .circle svg{ width:78px; height:78px; opacity:.7; color:rgb(79,57,246); }
+.step h4{ font-weight:700; font-size:24px; line-height:32px; color:#000; }
+.step p{ margin-top:12px; font-size:20px; line-height:30px; color:#000; white-space:pre-line; }
+.chev{ display:flex; flex-direction:column; align-items:center; color:rgb(163,179,255); }
+.chev svg{ width:34px; height:34px; }
+/* horizontal process (Social Travel) */
+.hstep{ display:flex; flex-direction:row; align-items:center; gap:20px; }
+.hcircle{ width:163px; height:163px; flex:none; border-radius:999px; background:rgb(224,231,255);
+  box-shadow:0 2px 10px rgba(0,0,0,.1); display:flex; align-items:center; justify-content:center; }
+.hcircle svg{ width:78px; height:78px; opacity:.7; color:rgb(79,57,246); }
+.harrow{ display:flex; color:rgb(163,179,255); flex:none; }
+.harrow svg{ width:34px; height:34px; }
+.hlabel{ width:256px; padding:0 8px; display:flex; flex-direction:column; gap:24px; align-items:center; text-align:center; }
+.hlabel .t{ font-family:'Open Sans',sans-serif; font-weight:700; font-size:27px; line-height:1.5; color:#000; }
+.hlabel .d{ font-size:20px; line-height:1.5; color:#000; white-space:pre-line; }

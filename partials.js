@@ -20,7 +20,7 @@
             a('Home.html#contact', 'Contact', 'contact') +
           '</nav>' +
           '<div class="nav-right">' +
-            '<a class="btn btn-primary" href="#" style="width:160px;">Resume</a>' +
+            '<a class="btn btn-primary" href="./assets/Trang Nguyen Resume.pdf" download="Trang Nguyen Resume.pdf" style="width:160px;">Resume</a>' +
           '</div>' +
         '</div>' +
       '</header>';

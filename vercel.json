@@ -1,0 +1,21 @@
+{
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "routes": [
+    { "src": "^/$", "dest": "/Home.html" },
+    { "src": "^/home$", "dest": "/Home.html" },
+    { "src": "^/about$", "dest": "/About.html" },
+    { "src": "^/playground$", "dest": "/Playground.html" },
+    { "src": "^/erp$", "dest": "/Real Estate ERP.html" },
+    { "src": "^/social-travel$", "dest": "/Social Travel Platform.html" },
+    { "src": "^/sports$", "dest": "/Sports Social Platform.html" }
+  ],
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        { "key": "Cache-Control", "value": "public, max-age=86400" }
+      ]
+    }
+  ]
+}
